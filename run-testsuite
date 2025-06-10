@@ -63,6 +63,9 @@ pass ql.mm
 pass set.2010-08-29.mm
 pass set.mm
 fail set-dist-bad1.mm
+fail out-of-range-saved-step-bad1.mm "Simple test for out of range compressed proof step references"
+fail demo0-illegal-label-bad1.mm "Simple test for illegal label names"
+fail demo0-dollar-in-math-symbol-bad1.mm "Simple test for $ in math symbols"
 
 # Wrap-up.
 
