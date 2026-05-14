@@ -69,6 +69,11 @@ install:
   # See: https://github.com/sorear/smetamath-rs
   - "[ -x  ~/.cargo/bin/smetamath ] || cargo install smetamath --vers 3.0.0"
   #
+  # Get and compile beweisys, a Rust verifier by Benedikt Schöps
+  # See: https://git.sr.ht/~m4dh0rs3/beweisys
+  - git clone https://git.sr.ht/~m4dh0rs3/beweisys
+  - (cd beweisys && cargo build --release)
+  #
   # Get and compile checkmm, a C++ verifier by Eric Schmidt
   - wget -q http://us.metamath.org/downloads/checkmm.cpp
   - g++ -O2 -o checkmm checkmm.cpp
